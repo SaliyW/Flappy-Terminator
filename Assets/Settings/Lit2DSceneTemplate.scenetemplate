@@ -10,10 +10,8 @@ Texture2D:
   m_ImageContentsHash:
     serializedVersion: 2
     Hash: 3eb422a44b812e16b34078a6083bea48
-  m_ForcedFallbackFormat: 4
-  m_DownscaleFallback: 0
   m_IsAlphaChannelOptional: 1
-  serializedVersion: 2
+  serializedVersion: 4
   m_Width: 1068
   m_Height: 615
   m_CompleteImageSize: 1970460
@@ -22,7 +20,8 @@ Texture2D:
   m_MipCount: 1
   m_IsReadable: 1
   m_IsPreProcessed: 0
-  m_IgnoreMasterTextureLimit: 0
+  m_IgnoreMipmapLimit: 0
+  m_MipmapLimitGroupName: 
   m_StreamingMipmaps: 0
   m_StreamingMipmapsPriority: 0
   m_VTOnly: 0
@@ -65,7 +64,44 @@ MonoBehaviour:
     the 2D Renderer in Universal RP.
   preview: {fileID: -3604256930052969394}
   dependencies:
-  - dependency: {fileID: 2800000, guid: b3ab972b21db85d48ade9657efdd4771, type: 3}
+  - dependency: {fileID: 2800000, guid: 2fd6421f253b4ef1a19526541f9ffc0c, type: 3}
+    instantiationMode: 1
+  - dependency: {fileID: 11400000, guid: 2e498d1c8094910479dc3e1b768306a4, type: 2}
+    instantiationMode: 1
+  - dependency: {fileID: 7400000, guid: cb4afa15f9907dc4db4474d620008052, type: 2}
+    instantiationMode: 0
+  - dependency: {fileID: 1939245619601230, guid: d2f2f92c494bd1c41970791d8041c000, type: 3}
+    instantiationMode: 0
+  - dependency: {fileID: 2800000, guid: 8aeb9e233fbb8f14db39770841b78b94, type: 3}
+    instantiationMode: 0
+  - dependency: {fileID: 2800000, guid: e6b022545f9826842af02253be50fb9e, type: 3}
+    instantiationMode: 0
+  - dependency: {fileID: 2800000, guid: f211384afa2e94b4fa6247ceda72555f, type: 3}
+    instantiationMode: 0
+  - dependency: {fileID: 7400000, guid: 6adad8d1712ad3742870e54031a38743, type: 2}
+    instantiationMode: 0
+  - dependency: {fileID: 2800000, guid: e9e8537b8255998458c38bcfa1f5ff0d, type: 3}
+    instantiationMode: 0
+  - dependency: {fileID: 9100000, guid: 1cb6ef22b2253a64493f78578bbc3017, type: 2}
+    instantiationMode: 0
+  - dependency: {fileID: 2800000, guid: ee148e281f3c41c5b4ff5f8a5afe5a6c, type: 3}
+    instantiationMode: 1
+  - dependency: {fileID: 7400000, guid: 3e7060fcf85e00e4eb8b64ee1bd1e3cf, type: 2}
+    instantiationMode: 0
+  - dependency: {fileID: 2800000, guid: a37e8466236089c45b610370218b5353, type: 3}
+    instantiationMode: 0
+  - dependency: {fileID: 9100000, guid: 6d3cdd22847330c439faedfc580266e0, type: 2}
+    instantiationMode: 0
+  - dependency: {fileID: 2800000, guid: eee87c9d516b1e8438c547dfbe3ac915, type: 3}
+    instantiationMode: 0
+  - dependency: {fileID: 9100000, guid: 5c8a296508b69fe429165a53e285aa4a, type: 2}
+    instantiationMode: 0
+  - dependency: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+    instantiationMode: 1
+  - dependency: {fileID: 2519875013462439027, guid: 4135fa8e5670c0949be8033f7a37eded, type: 3}
+    instantiationMode: 0
+  - dependency: {fileID: 12800000, guid: e3265ab4bf004d28a9537516768c1c75, type: 3}
     instantiationMode: 1
   templatePipeline: {fileID: 0}
+  badge: {fileID: 0}
   addToDefaults: 1
