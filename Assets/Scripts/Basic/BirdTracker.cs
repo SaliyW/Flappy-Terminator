@@ -5,7 +5,7 @@ public class BirdTracker : MonoBehaviour
     [SerializeField] private Bird _bird;
     [SerializeField] private float _xOffset = 1;
 
-    private void Update()
+    private void LateUpdate()
     {
         Follow();
     }
